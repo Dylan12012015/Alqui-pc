@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Facturación ALQUIPC</title>
+</head>
+<body>
+  <h2>Factura de Alquiler - ALQUIPC</h2>
+  
+  <form id="formFactura">
+    <label>Nombre del cliente:</label><br>
+    <input type="text" id="nombre" required><br><br>
+    
+    <label>Teléfono:</label><br>
+    <input type="text" id="telefono" required><br><br>
+    
+    <label>Email:</label><br>
+    <input type="email" id="email" required><br><br>
+    
+    <label>Número de equipos (mínimo 2):</label><br>
+    <input type="number" id="equipos" min="2" required><br><br>
+    
+    <label>Días iniciales:</label><br>
+    <input type="number" id="dias" min="1" required><br><br>
+    
+    <label>Días adicionales:</label><br>
+    <input type="number" id="diasAdicionales" min="0" value="0"><br><br>
+    
+    <label>Opción de alquiler:</label><br>
+    <select id="opcion">
+      <option value="ciudad">Dentro de la ciudad</option>
+      <option value="fuera">Fuera de la ciudad</option>
+      <option value="establecimiento">Dentro del establecimiento</option>
+    </select><br><br>
+    
+    <button type="submit">Generar Factura</button>
+  </form>
+  
+  <h3>Resultado:</h3>
+  <div id="resultado"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
